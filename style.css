@@ -1,0 +1,346 @@
+/* CSS GENERAL */
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --primary-color: #000000;
+  --secondary-color: #ffffff;
+  --tertiary-color: #64636360;
+  --cuarto-color: #ff5900;
+  --quinto-color: #002caf;
+  --spacing: 30px;
+  --spacingtb: calc(var(--spacing) * 0.8);
+  --spacingmmvl: calc(var(--spacing) * 0.7);
+
+  font-family: "Roboto", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1 {
+  font-size: 3.5rem;
+}
+h2 {
+  font-size: 2.8rem;
+}
+h3 {
+  font-size: 1.3rem;
+}
+
+::placeholder {
+  text-align: center;
+  color: var(--primary-color);
+  justify-content: center;
+  width: nowrap;
+}
+ul {
+  list-style: none;
+}
+
+body > header[id="portada"] {
+  position: relative;
+  background-image: url(assests/Rafahero2.jpg);
+  background-position: center;
+  background-size: cover;
+  align-items: center;
+  justify-content: center;
+   background-repeat: no-repeat;
+}
+body header a {
+  text-decoration: none;
+  color: var(--secondary-color);
+}
+
+body > header > nav {
+  min-height: 100px;
+  color: var(--cuarto-color);
+  display: flex;
+  flex-direction: row;
+  gap: var(--spacing);
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing);
+}
+
+body > header > nav {
+  display: flex;
+  gap: var(--spacing);
+  padding: var(--spacing);
+}
+body > header > nav > ul {
+  display: flex;
+  gap: var(--spacing);
+  padding: var(--spacing);
+}
+body > header > nav > a {
+  position: relative;
+  display: flex;
+  gap: var(--spacing);
+  justify-content: space-between;
+  align-items: center;
+}
+
+body > header > nav > a > img[id="logonav"] {
+  position: relative;
+  display: flex;
+  height: 25px;
+  align-items: right;
+  justify-content: stretch;
+}
+
+#hero {
+  color: var(--secondary-color);
+  min-height: 100%;
+  padding: var(--spacing);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing);
+  justify-content: center;
+  align-items: flex-start;
+  height: 90vh;
+  position: relative;
+  text-align: center;
+}
+
+body header section[id="hero"]:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: rgba(0, 0, 0, 0.427);
+  z-index: 0;
+}
+
+body > header section img[id="imagenhero"] {
+  height: 80px;
+  width: auto;
+  z-index: 1;
+}
+
+body > header section div {
+  z-index: 1;
+}
+
+body header section[id="hero"] p {
+  color: var(--secondary-color);
+  z-index: 1;
+}
+body a[class="abtn"] {
+  background-color: var(--primary-color);
+  color: var(--cuarto-color);
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: 1px solid var(--cuarto-color);
+  width: fit-content;
+  white-space: wrap;
+  z-index: 3;
+}
+
+footer {
+  height: 10vh;
+}
+
+footer > .links {
+  padding: var(--spacing);
+  border-bottom: 2px solid rgb(0, 0, 0);
+  display: flex;
+  gap: var(--spacing);
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+footer > .links ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+footer form {
+  display: flex;
+  flex-direction: column;
+  white-space: nowrap;
+  max-width: 400px;
+}
+
+footer label {
+  display: flex;
+  flex-direction: column;
+  white-space: nowrap;
+}
+
+footer input [type="email"] {
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: 1px solid var(--primary-color);
+  width: fit-content(stretch);
+  white-space: nowrap;
+}
+footer input[type="email"]:focus {
+  outline: none;
+  border-color: #4caf50;
+  box-shadow: 5px 5px 5px 5px rgba(76, 175, 80, 0.5);
+}
+
+footer .formBtn {
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: 1px solid var(--tertiary-color);
+  width: fit-content;
+  white-space: nowrap;
+}
+
+footer form input {
+  display: flex;
+  white-space: nowrap;
+  padding: 10px 16px;
+  border-radius: 6px;
+}
+
+footer form p {
+  max-width: 50%;
+}
+
+footer #burocracia {
+  padding: var(--spacing);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--spacing);
+  flex-wrap: wrap;
+}
+
+footer #burocracia img {
+  height: 18px;
+  width: auto;
+}
+
+footer #burocracia nav {
+  display: flex;
+  gap: var(--spacing);
+  flex-wrap: wrap;
+}
+
+footer #burocracia ul {
+  display: flex;
+  gap: 10px;
+}
+footer section {
+  position: relative;
+}
+
+footer section p[id="copyr"] {
+  justify-content: center;
+  text-align: center;
+  color: var(--primary-color);
+  padding: var(--spacing);
+}
+
+footer a {
+  text-decoration: none;
+  color: var(--primary-color);
+}
+
+/* BREAKPOINTS */
+
+
+
+/* Small tablets and larger mobile devices (481px - 768px) */
+@media (max-width: 768px) {
+  body {
+    font-size: 15px;
+  }
+  #navsecciones {
+    flex-direction: column;
+     align-items: center;
+    position: relative;
+    justify-content: center;
+        
+  }
+  #listaseccionesacceso{
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    position: relative;
+    justify-content: center;
+  }
+  h1 {
+    font-size: 3rem;
+  }
+  h2 {
+    font-size: 2.3rem;
+  }
+  h3 {
+    font-size: 1.2rem;
+  }
+}
+
+
+/* Tablets and small laptops (769px - 1024px) */
+@media (min-width: 769px) {
+  body {
+    font-size: 16px;
+  }
+  #navsecciones {
+    flex-direction: column;
+    
+  }
+  
+
+  h1 {
+    font-size: 3.2rem;
+  }
+  h2 {
+    font-size: 2.5rem;
+  }
+  h3 {
+    font-size: 1.3rem;
+  }
+}
+
+
+/* Large desktops and high-resolution screens (1080px and up) */
+@media (min-width: 1080px) {
+  body {
+    font-size: 18px;
+  }
+  #navsecciones {
+    flex-direction: row;
+  }
+  h1 {
+    font-size: 3.5rem;
+  }
+  h2 {
+    font-size: 2.8rem;
+  }
+  h3 {
+    font-size: 1.3rem;
+  }
+}
+
+/* Extra-large screens (1440px and up) */
+@media (min-width: 1440px) {
+  body {
+    font-size: 20px;
+  }
+  #navsecciones {
+    flex-direction: row;
+  }
+  h1 {
+    font-size: 3.8rem;
+  }
+  h2 {
+    font-size: 3rem;
+  }
+  h3 {
+    font-size: 1.5rem;
+  }
+}
+
